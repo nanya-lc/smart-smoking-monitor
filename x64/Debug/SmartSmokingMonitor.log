@@ -1,0 +1,6 @@
+﻿   Qt/MSBuild: 3.5.0.0
+   Qt: 6.9.1
+  MainWindow.cpp
+  MonitorPage.cpp
+  moc_MonitorPage.cpp
+  SmartSmokingMonitor.vcxproj -> E:\QT\VS_Qt\SmartSmokingMonitor\x64\Debug\SmartSmokingMonitor.exe

@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/SmartSmokingMonitor">
+        <file>style.qss</file>
+    </qresource>
+    <qresource prefix="/icons">
+        <file>vido.png</file>
+        <file>windows.png</file>
+    </qresource>
+</RCC>

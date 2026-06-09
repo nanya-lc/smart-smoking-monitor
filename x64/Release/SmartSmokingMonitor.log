@@ -1,0 +1,9 @@
+﻿   Qt/MSBuild: 3.5.0.0
+   Qt: 6.9.1
+  main.cpp
+  正在生成代码
+  72 of 132 functions (54.5%) were compiled, the rest were copied from previous compilation.
+    69 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  SmartSmokingMonitor.vcxproj -> E:\QT\VS_Qt\SmartSmokingMonitor\x64\Release\SmartSmokingMonitor.exe

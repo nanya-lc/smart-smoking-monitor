@@ -1,0 +1,41 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+        <Qt_DEFINES_>_WINDOWS;UNICODE;_UNICODE;WIN32;_ENABLE_EXTENDED_ALIGNED_STORAGE;WIN64;NDEBUG;QT_NO_DEBUG;QT_CHARTS_LIB;QT_OPENGLWIDGETS_LIB;QT_WIDGETS_LIB;QT_OPENGL_LIB;QT_MULTIMEDIA_LIB;QT_GUI_LIB;QT_CONCURRENT_LIB;QT_NETWORK_LIB;QT_SQL_LIB;QT_CORE_LIB</Qt_DEFINES_>
+    <Qt_INCLUDEPATH_>E:\QT\Qt\6.9.1\msvc2022_64\include;E:\QT\Qt\6.9.1\msvc2022_64\include\QtCharts;E:\QT\Qt\6.9.1\msvc2022_64\include\QtOpenGLWidgets;E:\QT\Qt\6.9.1\msvc2022_64\include\QtWidgets;E:\QT\Qt\6.9.1\msvc2022_64\include\QtOpenGL;E:\QT\Qt\6.9.1\msvc2022_64\include\QtMultimedia;E:\QT\Qt\6.9.1\msvc2022_64\include\QtGui;E:\QT\Qt\6.9.1\msvc2022_64\include\QtConcurrent;E:\QT\Qt\6.9.1\msvc2022_64\include\QtNetwork;E:\QT\Qt\6.9.1\msvc2022_64\include\QtSql;E:\QT\Qt\6.9.1\msvc2022_64\include\QtCore;E:\QT\Qt\6.9.1\msvc2022_64\mkspecs\win32-msvc</Qt_INCLUDEPATH_>
+    <Qt_STDCPP_>stdcpp17</Qt_STDCPP_>
+    <Qt_RUNTIME_>MultiThreadedDLL</Qt_RUNTIME_>
+    <Qt_CL_OPTIONS_>-Zc:rvalueCast -Zc:inline -Zc:strictStrings -Zc:throwingNew -permissive- -Zc:__cplusplus -Zc:externConstexpr -utf-8</Qt_CL_OPTIONS_>
+    <Qt_LIBS_>E:\QT\Qt\6.9.1\msvc2022_64\lib\Qt6Charts.lib;E:\QT\Qt\6.9.1\msvc2022_64\lib\Qt6OpenGLWidgets.lib;E:\QT\Qt\6.9.1\msvc2022_64\lib\Qt6Widgets.lib;E:\QT\Qt\6.9.1\msvc2022_64\lib\Qt6OpenGL.lib;E:\QT\Qt\6.9.1\msvc2022_64\lib\Qt6Multimedia.lib;E:\QT\Qt\6.9.1\msvc2022_64\lib\Qt6Gui.lib;E:\QT\Qt\6.9.1\msvc2022_64\lib\Qt6Concurrent.lib;E:\QT\Qt\6.9.1\msvc2022_64\lib\Qt6Network.lib;E:\QT\Qt\6.9.1\msvc2022_64\lib\Qt6Sql.lib;E:\QT\Qt\6.9.1\msvc2022_64\lib\Qt6Core.lib;E:\QT\Qt\6.9.1\msvc2022_64\lib\Qt6EntryPoint.lib;shell32.lib</Qt_LIBS_>
+    <Qt_LINK_OPTIONS_>"/MANIFESTDEPENDENCY:type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' publicKeyToken='6595b64144ccf1df' language='*' processorArchitecture='*'"</Qt_LINK_OPTIONS_>
+        <QMake_QT_SYSROOT_></QMake_QT_SYSROOT_>
+    <QMake_QT_INSTALL_PREFIX_>E:/QT/Qt/6.9.1/msvc2022_64</QMake_QT_INSTALL_PREFIX_>
+    <QMake_QT_INSTALL_ARCHDATA_>E:/QT/Qt/6.9.1/msvc2022_64</QMake_QT_INSTALL_ARCHDATA_>
+    <QMake_QT_INSTALL_DATA_>E:/QT/Qt/6.9.1/msvc2022_64</QMake_QT_INSTALL_DATA_>
+    <QMake_QT_INSTALL_DOCS_>E:/QT/Qt/Docs/Qt-6.9.1</QMake_QT_INSTALL_DOCS_>
+    <QMake_QT_INSTALL_HEADERS_>E:/QT/Qt/6.9.1/msvc2022_64/include</QMake_QT_INSTALL_HEADERS_>
+    <QMake_QT_INSTALL_LIBS_>E:/QT/Qt/6.9.1/msvc2022_64/lib</QMake_QT_INSTALL_LIBS_>
+    <QMake_QT_INSTALL_LIBEXECS_>E:/QT/Qt/6.9.1/msvc2022_64/bin</QMake_QT_INSTALL_LIBEXECS_>
+    <QMake_QT_INSTALL_BINS_>E:/QT/Qt/6.9.1/msvc2022_64/bin</QMake_QT_INSTALL_BINS_>
+    <QMake_QT_INSTALL_TESTS_>E:/QT/Qt/6.9.1/msvc2022_64/tests</QMake_QT_INSTALL_TESTS_>
+    <QMake_QT_INSTALL_PLUGINS_>E:/QT/Qt/6.9.1/msvc2022_64/plugins</QMake_QT_INSTALL_PLUGINS_>
+    <QMake_QT_INSTALL_QML_>E:/QT/Qt/6.9.1/msvc2022_64/qml</QMake_QT_INSTALL_QML_>
+    <QMake_QT_INSTALL_TRANSLATIONS_>E:/QT/Qt/6.9.1/msvc2022_64/translations</QMake_QT_INSTALL_TRANSLATIONS_>
+    <QMake_QT_INSTALL_CONFIGURATION_></QMake_QT_INSTALL_CONFIGURATION_>
+    <QMake_QT_INSTALL_EXAMPLES_>E:/QT/Qt/Examples/Qt-6.9.1</QMake_QT_INSTALL_EXAMPLES_>
+    <QMake_QT_INSTALL_DEMOS_>E:/QT/Qt/Examples/Qt-6.9.1</QMake_QT_INSTALL_DEMOS_>
+    <QMake_QT_HOST_PREFIX_>E:/QT/Qt/6.9.1/msvc2022_64</QMake_QT_HOST_PREFIX_>
+    <QMake_QT_HOST_DATA_>E:/QT/Qt/6.9.1/msvc2022_64</QMake_QT_HOST_DATA_>
+    <QMake_QT_HOST_BINS_>E:/QT/Qt/6.9.1/msvc2022_64/bin</QMake_QT_HOST_BINS_>
+    <QMake_QT_HOST_LIBEXECS_>E:/QT/Qt/6.9.1/msvc2022_64/bin</QMake_QT_HOST_LIBEXECS_>
+    <QMake_QT_HOST_LIBS_>E:/QT/Qt/6.9.1/msvc2022_64/lib</QMake_QT_HOST_LIBS_>
+    <QMake_QMAKE_SPEC_>win32-msvc</QMake_QMAKE_SPEC_>
+    <QMake_QMAKE_XSPEC_>win32-msvc</QMake_QMAKE_XSPEC_>
+    <QMake_QMAKE_VERSION_>3.1</QMake_QMAKE_VERSION_>
+    <QMake_QT_VERSION_>6.9.1</QMake_QT_VERSION_>
+    <QtBkup_QtHash>jZFNasNADIWvohPEbSiBLrJQNKqjZv4qaRpCKb7/LTo2LoZu6sXAMHrfk57mSwJnF3+cT4fXw/OU7JOOT8fjdHoBuqK6AZVMTbXL+lUZxiaQWnRJHAQhs9+L3sA+ItwljNyRi+TlBH6TzHYeqpZ3Jh/EOS2P4lLyqKXVgSKVVCVyV3EXEpsV3VQGkim2wBX9utcKQ1haYFzhINoHKCpsYB6o1r1WEfPYcGRzzAE1gLa+scR7+VUe5aKoD6A4lTqn372WLcsKQvf6h+6xb8MG9uVx7j9Nc/y5tm+GPy6/7ZUjo/H3Dw==</QtBkup_QtHash>
+    <QtVersion>6.9.1</QtVersion>
+    <QtVersionMajor>6</QtVersionMajor>
+    <QtVersionMinor>9</QtVersionMinor>
+    <QtVersionPatch>1</QtVersionPatch>
+  </PropertyGroup>
+</Project>

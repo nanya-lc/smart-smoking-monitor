@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ui">
+      <UniqueIdentifier>{f742b394-ef7d-4ef6-a905-adf9ec96f735}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\login">
+      <UniqueIdentifier>{2ccb8697-b711-425a-9f96-ee30ceefa295}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\monitor">
+      <UniqueIdentifier>{007a6db3-a7d9-4a46-a430-6c14528eb242}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\alarm">
+      <UniqueIdentifier>{f2318dc5-8ce3-4950-9b06-a06762bcd50f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\dashboard">
+      <UniqueIdentifier>{d533ed08-af79-44b8-9c5e-5c4cc99a4e12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\widgets">
+      <UniqueIdentifier>{fa5e8e1c-3e8a-44df-a315-c8b44347330a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core">
+      <UniqueIdentifier>{0cbd08a3-c8ef-446e-92ab-bba5d5c3cc30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core\video">
+      <UniqueIdentifier>{6ed5e36f-2207-444a-85dd-b6520e36b0ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core\ai">
+      <UniqueIdentifier>{e1f772d1-346d-4580-8747-bde44852b10c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core\alarm">
+      <UniqueIdentifier>{f0982703-6018-45b8-97ee-70797789ec38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core\database">
+      <UniqueIdentifier>{56a83bdf-448c-40e3-b1b5-f0e236d6bb17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core\network">
+      <UniqueIdentifier>{732e32a6-6756-4034-a3ea-5f09a71ef716}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core\system">
+      <UniqueIdentifier>{7f335a45-82d4-4d43-99a4-eb6dbe8c9ef1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="threads">
+      <UniqueIdentifier>{6d1be627-656f-4d21-bd90-dcc4a637970e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="managers">
+      <UniqueIdentifier>{3035659e-aded-4e88-acb3-e6ecfaf726e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="models">
+      <UniqueIdentifier>{888b23cd-6274-45df-b794-5409b60c88b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="services">
+      <UniqueIdentifier>{ac6eda08-a0b1-46ce-9d8d-620d40cd0007}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="utils">
+      <UniqueIdentifier>{77d43486-bf55-494a-8e74-2321243087fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="resources">
+      <UniqueIdentifier>{e5c0ad6f-a12f-4967-98c2-aa670090ab63}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="config">
+      <UniqueIdentifier>{c5b0740f-7572-4129-93a9-14dcb2fad82f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="weights">
+      <UniqueIdentifier>{f0f52224-a854-4db1-a8e8-d9d845e73bc9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="logs">
+      <UniqueIdentifier>{eb219668-6da5-47cd-93fa-b3ea8aaffae0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="third_party">
+      <UniqueIdentifier>{bb30586e-a2e5-4150-bfc6-117a660e5158}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="core\database\DatabaseManager.cpp">
+      <Filter>core\database</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="ui\login\LoginWidget.cpp">
+      <Filter>ui\login</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\monitor\AdminPage.cpp">
+      <Filter>ui\monitor</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\monitor\DevOpsPage.cpp">
+      <Filter>ui\monitor</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\monitor\MainWindow.cpp">
+      <Filter>ui\monitor</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\monitor\ManagerPage.cpp">
+      <Filter>ui\monitor</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\monitor\MonitorPage.cpp">
+      <Filter>ui\monitor</Filter>
+    </ClCompile>
+    <ClCompile Include="core\video\VideoCaptureWorker.cpp">
+      <Filter>core\video</Filter>
+    </ClCompile>
+    <ClCompile Include="threads\ThreadManager.cpp">
+      <Filter>threads</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="core\database\DatabaseManager.h">
+      <Filter>core\database</Filter>
+    </ClInclude>
+    <ClInclude Include="models\UserInfo.h">
+      <Filter>models</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\login\LoginWidget.h">
+      <Filter>ui\login</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\monitor\AdminPage.h">
+      <Filter>ui\monitor</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\monitor\DevOpsPage.h">
+      <Filter>ui\monitor</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\monitor\MainWindow.h">
+      <Filter>ui\monitor</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\monitor\ManagerPage.h">
+      <Filter>ui\monitor</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\monitor\MonitorPage.h">
+      <Filter>ui\monitor</Filter>
+    </ClInclude>
+    <ClInclude Include="core\video\VideoCaptureWorker.h">
+      <Filter>core\video</Filter>
+    </ClInclude>
+    <ClInclude Include="threads\ThreadManager.h">
+      <Filter>threads</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <QtUi Include="ui\login\LoginWidget.ui">
+      <Filter>ui\login</Filter>
+    </QtUi>
+    <QtUi Include="ui\monitor\AdminPage.ui">
+      <Filter>ui\monitor</Filter>
+    </QtUi>
+    <QtUi Include="ui\monitor\DevOpsPage.ui">
+      <Filter>ui\monitor</Filter>
+    </QtUi>
+    <QtUi Include="ui\monitor\MainWindow.ui">
+      <Filter>ui\monitor</Filter>
+    </QtUi>
+    <QtUi Include="ui\monitor\ManagerPage.ui">
+      <Filter>ui\monitor</Filter>
+    </QtUi>
+    <QtUi Include="ui\monitor\MonitorPage.ui">
+      <Filter>ui\monitor</Filter>
+    </QtUi>
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="resources\SmartSmokingMonitor.qrc">
+      <Filter>resources</Filter>
+    </QtRcc>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="resources\style.qss" />
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="core\database\DatabaseManager.h" />
+    <QtMoc Include="ui\login\LoginWidget.h" />
+    <QtMoc Include="ui\monitor\AdminPage.h" />
+    <QtMoc Include="ui\monitor\DevOpsPage.h" />
+    <QtMoc Include="ui\monitor\MainWindow.h" />
+    <QtMoc Include="ui\monitor\ManagerPage.h" />
+    <QtMoc Include="ui\monitor\MonitorPage.h" />
+    <QtMoc Include="core\video\VideoCaptureWorker.h" />
+    <QtMoc Include="threads\ThreadManager.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resources\vido.png" />
+    <Image Include="resources\windows.png" />
+  </ItemGroup>
+</Project>
